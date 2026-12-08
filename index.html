@@ -387,6 +387,22 @@
   .paper-list-cols { columns: 2 340px; column-gap: 2rem; }
   .paper-list .paper-authors { display: block; font-style: italic; font-size: 12.5px; color: var(--ink-muted); margin-top: 1px; }
 
+  /* SESSION CHAIRS */
+  .sched-chair {
+    margin-top: 4px;
+    font-size: 13px;
+    color: var(--teal-dark);
+    font-weight: 500;
+  }
+  .sched-chair b {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-right: 6px;
+  }
+
   /* SPEAKERS */
   .speakers-grid {
     display: grid;
@@ -1143,6 +1159,7 @@
         <div class="sched-event">
           <strong><span class="stag stag-paper">Oral Papers</span>Paper Session I</strong>
           <!-- <span>15 min presentation + 5 min Q&amp;A each</span> -->
+          <div class="sched-chair"><b>Session Chair</b>Amjad Abu-Jbara</div>
           <ol class="paper-list">
             <li>AUDIT: Validating LLM Judges Through Controlled Error Injection<span class="paper-authors">Md Mahmudur Rahman, Harsh Peswani, Elaine Wong, Dhruv Garg</span></li>
             <li>Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels<span class="paper-authors">Guneet Kohli</span></li>
@@ -1163,6 +1180,7 @@
         <div class="sched-event">
           <strong><span class="stag stag-spotlight">Junior Spotlight</span>Junior Spotlight Talks</strong>
           <span>Presentations for student and early-career authors</span>
+          <div class="sched-chair"><b>Session Chair</b>Hui Wan</div>
           <ol class="paper-list">
             <li>An Auditing Agent Asserts at Ceiling Whether or Not There Is Anything to Find<span class="paper-authors">Aarav Shah</span></li>
             <li>An LLM Judge for Subjective Behavior: Calibrate, Validate, Freeze, Then Optimize<span class="paper-authors">Jules Roussel</span></li>
@@ -1176,6 +1194,7 @@
        <div class="sched-event">
           <strong><span class="stag stag-paper">Oral Papers</span>Paper Session II</strong>
           <!-- <span>15 min presentation + 5 min Q&amp;A each</span> -->
+          <div class="sched-chair"><b>Session Chair</b>Ehsan Aghaei</div>
           <ol class="paper-list">
             <li>When Large Language Model Judges Meet Watermarks: Provenance Signals Distort Automated Evaluation<span class="paper-authors">Osama Zafar, Alexander Nemecek, Erman Ayday</span></li>
             <li>LLM Judges Punish Verbalized Evaluation Awareness<span class="paper-authors">Noah T. Rossi, Ryan Lundqvist, Santiago Aranguri</span></li>
@@ -1196,6 +1215,7 @@
         <div class="sched-event">
           <strong><span class="stag stag-panel">Panel</span>Panel Discussion</strong>
           <span>"When a judge fails inside a production pipeline, who is responsible for detecting it — and what would that even look like?"</span>
+          <div class="sched-chair"><b>Moderator</b>Jayash Koshal</div>
         </div>
       </div>
       <div class="schedule-row">
@@ -1203,6 +1223,7 @@
         <div class="sched-event">
           <strong><span class="stag stag-poster">Poster</span>Poster Session &amp; Networking</strong>
           <span>75-minute poster session for accepted papers</span>
+          <div class="sched-chair"><b>Poster Chair</b>Meghana Makhija</div>
           <ol class="paper-list paper-list-cols">
             <li>When the Judge Selects the Data: An Outcome Audit of LLM Answer-Preservation Screens<span class="paper-authors">YUXIANG WEI</span></li>
             <li>When the Grader Is Fooled: Measuring How Often LLM Judges Accept Plausible-Wrong Answers Across Six Model Families<span class="paper-authors">Veerendra Kumar Sunkavalli</span></li>
